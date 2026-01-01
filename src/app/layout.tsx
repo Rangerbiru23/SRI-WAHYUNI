@@ -43,6 +43,7 @@ export default function RootLayout({
   return (
     <html lang="id" suppressHydrationWarning>
       <head>
+        <meta name="facebook-domain-verification" content="onpe790iulbmjkvqd93jk7b0ale85h" />
         <style>{`
           html {
             scroll-behavior: smooth;
